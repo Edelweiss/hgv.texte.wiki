@@ -5,3 +5,9 @@
 * using the following regex to build the new paths
 
 `id: "([^;]+;[^;]*;[^;]*;[^;]+;[^;]*;[^;]*|[^;]+;[^;]*;[^;]+)" # Publikation, Band*, ZusBand*, Nummer, Seite*, zusaetzlich* `
+
+## Styles and Layout
+
+CSS
+
+    <link rel="stylesheet" type="text/css" href="HGV-Paragr.css">
