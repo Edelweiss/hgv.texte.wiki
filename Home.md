@@ -11,3 +11,9 @@
 CSS
 
     <link rel="stylesheet" type="text/css" href="HGV-Paragr.css">
+
+## Update from Aquila mySQL/mariaDB datase
+
+```sql
+SELECT concat('<P><A HREF="https://aquila.zaw.uni-heidelberg.de/ddb/', publikation, ';', band, ';', zusBand, ';', nummer, ';', seite, ';', zusaetzlich, '" TARGET="HGV">', publikationLang, '</A></P>') FROM hgv WHERE DATE(modifiedAt) = '2021-09-23' ORDER BY publikation, band, zusBand, nummer, seite, zusaetzlich;
+```
