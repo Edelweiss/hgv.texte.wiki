@@ -15,5 +15,12 @@ CSS
 ## Update from Aquila mySQL/mariaDB datase
 
 ```sql
-SELECT concat('<P><A HREF="https://aquila.zaw.uni-heidelberg.de/ddb/', publikation, ';', band, ';', zusBand, ';', nummer, ';', seite, ';', zusaetzlich, '" TARGET="HGV">', publikationLang, '</A></P>') FROM hgv WHERE DATE(modifiedAt) = '2022-01-20' ORDER BY publikation, band, zusBand, nummer, seite, zusaetzlich LIMIT 500;
+SELECT 
+  concat('<P><A HREF="https://aquila.zaw.uni-heidelberg.de/ddb/', publikation, ';', IF(band AND band > 0, band, ''), ';', zusBand, ';', nummer, ';', seite, ';', zusaetzlich, '" TARGET="HGV">', publikationLang, '</A></P>')
+FROM
+  hgv
+WHERE
+  DATE(modifiedAt) = '2022-01-20'
+ORDER BY
+  publikation, band, zusBand, nummer, seite, zusaetzlich 
 ```
