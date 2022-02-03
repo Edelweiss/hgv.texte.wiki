@@ -20,7 +20,9 @@ SELECT
 FROM
   hgv
 WHERE
-  DATE(modifiedAt) = '2022-01-20'
+  DATE(modifiedAt) = '2022-02-03'
+GROUP BY
+  hgvId
 ORDER BY
-  publikation, band, zusBand, nummer, seite, zusaetzlich 
+  publikation, band, zusBand, nummer, seite, zusaetzlich
 ```
